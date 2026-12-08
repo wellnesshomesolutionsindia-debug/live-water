@@ -419,8 +419,10 @@ table.cmp tr:last-child td { border-bottom: none; }
 /* ── CTA / Contact ── */
 .cta-grid { display: grid; grid-template-columns: 1fr 0.9fr; gap: 48px; align-items: start; max-width: 960px; margin: 0 auto; }
 .cta-copy h2 { font-size: clamp(1.9rem, 3.8vw, 2.7rem); margin-bottom: 16px; }
-.cta-copy > p { color: var(--hero-dim); font-size: 1.05rem; margin-bottom: 28px; max-width: 420px; }
-.ci-item { display: flex; align-items: center; gap: 13px; margin-bottom: 15px; font-size: 0.96rem; color: var(--hero-text); }
+.cta-copy > p { color: var(--text); font-size: 1.05rem; margin-bottom: 28px; max-width: 480px; line-height: 1.75; }
+.ci-item { display: flex; align-items: center; gap: 13px; margin-bottom: 15px; font-size: 0.96rem; color: var(--ink); font-weight: 500; }
+.ci-item span { color: var(--ink); opacity: 1; }
+.ci-item a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .ci-item svg { width: 19px; height: 19px; stroke: var(--accent); fill: none; stroke-width: 2; flex-shrink: 0; }
 .wa {
   display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #fff;
@@ -431,14 +433,14 @@ table.cmp tr:last-child td { border-bottom: none; }
 .form-card h3 { font-family: var(--font-b); font-size: 1.1rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
 .form-card .fsub { font-size: 0.86rem; color: var(--dim); margin-bottom: 20px; }
 .field { margin-bottom: 15px; }
-.field label { display: block; font-size: 0.74rem; font-weight: 700; color: var(--dim); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.05em; }
+.field label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--text); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.05em; }
 .field input, .field select {
   width: 100%; padding: 11px 14px; font-size: 0.92rem; font-family: var(--font-b);
   background: var(--bg); border: 1px solid var(--border); border-radius: 8px; color: var(--ink); transition: border-color 0.2s;
 }
 .field input:focus, .field select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .form-card .btn-accent { width: 100%; justify-content: center; margin-top: 4px; }
-.form-note { font-size: 0.76rem; color: var(--dim); text-align: center; margin-top: 12px; }
+.form-note { font-size: 0.78rem; color: var(--text); text-align: center; margin-top: 12px; line-height: 1.5; }
 .form-alt { display: block; width: 100%; text-align: center; background: none; border: none; cursor: pointer; margin-top: 12px; font-family: var(--font-b); font-size: 0.82rem; color: var(--dim); text-decoration: underline; }
 .form-alt:hover { color: var(--accent); }
 
@@ -507,7 +509,16 @@ footer { background: var(--hero-3); color: #7488A2; padding: 56px 0 30px; }
   .nav-links li:not(:last-child) { display: none; }
 }
 @media (max-width: 560px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
   .sec { padding: 64px 0; }
+  .cta-grid { gap: 28px; }
+  .cta-copy h2 { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .cta-copy > p { font-size: 1rem; }
+  .ci-item { font-size: 0.94rem; overflow-wrap: anywhere; }
+  .wa { width: 100%; justify-content: center; }
+  .form-card { padding: 22px 18px; }
+  .nav-in { padding-left: 18px; padding-right: 18px; }
+  .logo { font-size: 1.25rem; }
   .why-grid { grid-template-columns: 1fr; }
   .ph-uses { grid-template-columns: 1fr; }
   .cert-band { grid-template-columns: 1fr; }
